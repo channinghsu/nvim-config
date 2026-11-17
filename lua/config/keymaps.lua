@@ -154,4 +154,3 @@ end, opts("Toggle lazygit"))
 
 map("n", "<leader>pp", "<Cmd>Lazy<CR>", opts("Open Lazy"))
 map("n", "<leader>pu", "<Cmd>Lazy update<CR>", opts("Update Lazy"))
-map("n", "<leader>pP", "<Cmd>Lazy profile<CR>", opts("Profile Lazy"))
